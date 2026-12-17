@@ -1,2 +1,2 @@
 # ns-store
-NS Store - FiveM Resources Marketplace
+NS Store - Boutique de ressources FiveM
